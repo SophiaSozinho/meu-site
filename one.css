@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    scroll-behavior: smooth;
+  }
+  header {
+    position: fixed;
+    width: 100%;
+    background-color: #6200ea;
+    color: white;
+    padding: 1rem;
+    top: 0;
+  }
+  nav a {
+    color: white;
+    margin: 0 1rem;
+    text-decoration: none;
+  }
+  .bloco {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #inicio { background-color: #ede7f6; }
+  #servicos { background-color: #d1c4e9; }
+  #contato { background-color: #b39ddb; }
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #6200ea;
+    color: white;
+  }
+  

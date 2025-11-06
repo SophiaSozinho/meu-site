@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background-color: #eef5ff;
+  }
+  header {
+    background-color: #0066ff;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+  }
+  table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+  }
+  th, td {
+    border: 1px solid #ccc;
+    padding: 0.5rem;
+    text-align: center;
+  }
+  footer {
+    background-color: #003d99;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  
+  

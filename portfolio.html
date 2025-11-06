@@ -1,0 +1,73 @@
+<!DOCTYPE html> 
+<!-- Indica ao navegador que este é um documento HTML5 -->
+
+<html lang="pt-BR"> 
+<!-- Inicia o documento HTML e define o idioma da página como português do Brasil -->
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Define o conjunto de caracteres usado (UTF-8 suporta acentuação e caracteres especiais) -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Faz a página se ajustar bem em dispositivos móveis (responsividade) -->
+
+  <title>Portfólio</title>
+  <!-- Título da aba do navegador -->
+
+  <link rel="stylesheet" href="portfolio.css">
+  <!-- Liga este HTML a um arquivo CSS externo chamado "portfolio.css" -->
+</head>
+
+<body>
+  <!-- Corpo do documento: tudo que aparece na tela fica aqui -->
+
+  <header>
+    <!-- Cabeçalho do site (geralmente contém logo, título e menu de navegação) -->
+
+    <h1>Meu Portfólio</h1>
+    <!-- Título principal da página -->
+
+    <nav>
+      <!-- Área de navegação com links para diferentes seções da página -->
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <!-- Cada link usa um "id" da página para rolar até a seção correspondente -->
+    </nav>
+  </header>
+
+  <main>
+    <!-- Conteúdo principal da página -->
+
+    <section id="projetos">
+      <!-- Primeira seção: mostra os projetos -->
+
+      <h2>Projetos Recentes</h2>
+      <!-- Subtítulo da seção -->
+
+      <div class="grid">
+        <!-- Um contêiner para organizar os projetos em uma grade -->
+        <div class="card">Projeto 1</div>
+        <div class="card">Projeto 2</div>
+        <div class="card">Projeto 3</div>
+        <!-- Cada "card" representa um projeto -->
+      </div>
+    </section>
+
+    <section id="sobre">
+      <!-- Segunda seção: informações pessoais -->
+
+      <h2>Sobre Mim</h2>
+      <p>Sou desenvolvedora front-end e adoro criar interfaces criativas.</p>
+      <!-- Um pequeno texto descrevendo quem é a pessoa -->
+    </section>
+  </main>
+
+  <footer>
+    <!-- Rodapé da página -->
+    <p>© 2025 - Portfólio de teste</p>
+    <!-- Texto de direitos autorais ou informações finais -->
+  </footer>
+</body>
+</html>
+

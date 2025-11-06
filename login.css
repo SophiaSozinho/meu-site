@@ -1,0 +1,30 @@
+body {
+    font-family: sans-serif;
+    background-color: #f5f5dc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  .container {
+    background-color: #fff8e1;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  input, button {
+    display: block;
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 0.7rem;
+  }
+  button {
+    background-color: #f9a825;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  
+  

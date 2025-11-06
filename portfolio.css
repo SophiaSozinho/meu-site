@@ -1,0 +1,50 @@
+/* Define o estilo global do corpo da página */
+body {
+  margin: 0; /* Remove as margens padrão do navegador */
+  font-family: Arial, sans-serif; /* Define a fonte padrão */
+  background-color: #faf6ff; /* Cor de fundo clara e suave */
+}
+
+/* Estiliza o cabeçalho (header) da página */
+header {
+  background-color: #7b2cbf; /* Roxo principal */
+  color: #fff; /* Texto branco */
+  padding: 1rem; /* Espaçamento interno */
+  text-align: center; /* Centraliza o texto */
+}
+
+/* Estilo para os links dentro do menu de navegação (nav) */
+nav a {
+  margin: 0 1rem; /* Espaçamento horizontal entre os links */
+  color: #fff; /* Cor branca para o texto */
+  text-decoration: none; /* Remove o sublinhado padrão */
+}
+
+/* Cria um layout em grade (grid) responsivo */
+.grid {
+  display: grid; /* Ativa o layout em grid */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+  /* Cria colunas que se ajustam automaticamente — mínimo de 200px e máximo de 1 fração do espaço disponível */
+  gap: 1rem; /* Espaçamento entre os itens */
+  padding: 1rem; /* Espaçamento interno */
+}
+
+/* Define o estilo dos cartões (itens da grade) */
+.card {
+  background-color: #e8defc; /* Fundo lilás claro */
+  padding: 2rem; /* Espaçamento interno */
+  border-radius: 10px; /* Bordas arredondadas */
+  text-align: center; /* Centraliza o conteúdo do cartão */
+}
+
+/* Estiliza o rodapé (footer) da página */
+footer {
+  background-color: #5a189a; /* Roxo mais escuro que o header */
+  color: white; /* Texto branco */
+  text-align: center; /* Centraliza o texto */
+  padding: 1rem; /* Espaçamento interno */
+}
+
+  
+  
+  

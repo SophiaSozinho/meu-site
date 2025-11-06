@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f0fff4;
+  }
+  header {
+    background-color: #00b86b;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+  }
+  .produtos {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 2rem;
+  }
+  .produto {
+    background-color: #ccffe5;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+  }
+  footer {
+    background-color: #007a4d;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  
+  
